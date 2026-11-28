@@ -21,11 +21,11 @@ Research Objectives
 - Evaluate relationships between borrower characteristics and loan approival
 
 Development Roadmap
-  - Exploratory Data Analysis
-  - Data Cleaning & Preparation
-  - Descriptive and inferential Statistics
-  - Data Visualization
-  - Statistical & predictive modeling of choice
+Step 1: Exploratory Data Analysis
+Step 2: Data Cleaning & Preparation
+Step 3: Descriptive and inferential Statistics
+Step 4: Data Visualization
+Step 5: Statistical & predictive modeling of choice
 
 
 Project Status:
