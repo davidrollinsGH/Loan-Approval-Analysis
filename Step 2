@@ -5,11 +5,23 @@ With that being said i will also demonstrate what i would do in the case of a re
 See below:
 
 
+print(" --- DATA QUALITY ASSESSMENT --- ")
 
+# Checking for duplicate records - Identifying repeated records
+print("Duplicate records:")
+print(df.duplicated().sum())
 
+# Checking for undefined values - Identify records that are undefined
+print("Missing values:")
+print(df.isnull().sum())
 
+# Checking for data types - Identify data types
+print(" Column data types")
+print(df.dtypes)
 
-
+# Checking for unique values - Checking for variable diversity
+print("Unique values")
+print(df.nunique())
 
 
 
