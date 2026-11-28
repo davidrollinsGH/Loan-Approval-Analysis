@@ -1,0 +1,49 @@
+# Statistical Analysis
+# Selecting numerical variables for analysis
+
+# Step 3 Statistical Analysis
+numeric_data = df[
+    ['annual_income',
+    'credit_score',
+    'loan_amount',
+    'debt_to_income_ratio_pct',
+    'loan_to_value_ratio_pct',
+    'employment_length_years',
+    'savings_balance',
+    'prior_delinquencies',
+    'loan_approved']
+]
+print("Selected variables:")
+print(numeric_data.columns)
+
+# Calculate Pearson correlation matrix - Measures the strength and direction of a linear relationship between 2 variables
+
+correlation_matrix = numeric_data.corr(method = 'pearson')
+print("-- Pearson Correlation Matrix --")
+print(correlation_matrix)
+
+# Rank variables by correlation with loan approval - Ranks the variables according to their correlation with the approval outcome highest to lowest
+approval_correlations = (
+    correlation_matrix['loan_approved'].sort_values(ascending=False)
+)
+
+print("-- Correlations With Loan Approvals --")
+print(approval_correlations)
+
+# Hypothesis Testing
+# Credit Score vs Loan Approval
+
+correlation, p_value = stats.pointbiserialr(
+    df['loan_approved'],
+    df['credit_score']
+)
+
+print("-- Hypothesis Testing --")
+print("Credit Score vs Loan Approval")
+print("Correlation:", correlation)
+print("P-value:", p_value)
+
+if p_value < 0.05:
+    print("Reject the null hypothesis.")
+else:
+    print("Fail to reject the null hypothesis.")
