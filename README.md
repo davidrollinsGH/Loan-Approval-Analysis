@@ -26,7 +26,8 @@ Step 2: Data Cleaning & Preparation
 Step 3: Descriptive and inferential Statistics
 Step 4: Data Visualization
 Step 5: Statistical & predictive modeling of choice
+Step 6: Project Analysis Deep Dive
 
 
 Project Status:
-In development - Initial data exploration and descriptive statistics implemented using Pandas and Numpy
+In Development - Step 6: Project Analysis Deep Dive
