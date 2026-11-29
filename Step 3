@@ -1,6 +1,6 @@
 # Statistical Analysis
 # Selecting numerical variables for analysis
-
+ 
 # Step 3 Statistical Analysis
 numeric_data = df[
     ['annual_income',
