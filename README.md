@@ -15,10 +15,7 @@ Technical Stack
 - Scikit-learn
 
 Research Objectives
-- Analyze borrower financial and credit characteristics
-- Examine debt-to-income and loan-to-value ratios
-- Prior delinquencies and savings balances
-- Evaluate relationships between borrower characteristics and loan approival
+- Evaluate relationships between borrower characteristics and loan approval status
 
 Development Roadmap
 Step 1: Exploratory Data Analysis
@@ -29,5 +26,5 @@ Step 5: Statistical & predictive modeling of choice
 Step 6: Project Analysis Deep Dive
 
 
-Project Status:
+Project Status: 12/29
 In Development - Step 6: Project Analysis Deep Dive
