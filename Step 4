@@ -1,6 +1,6 @@
 # Step 4 DATA VISUALIZATION
 
-# Loan approval rate by DTI
+# Loan approval rate by DTI 
 
 df['DTI_Category'] = pd.cut(
     df['debt_to_income_ratio_pct'],
