@@ -1,4 +1,4 @@
-Data Source & Quality:
+Data Source & Quality: 
 
 The dataset used in this project was synthetically generated for educational and analytical purposes. It contains 500 simulated loan applications and does not represent actual borrowers, or financial institution. The dataet was created to provide a structured environment for practicing data exploration, statistical analysis, and predictive modeling. But also this project is meant to serve as my initial intro to data science, as well as a learning tool for myself with Python. 
 With that being said i will also demonstrate what i would do in the case of a real dataset, and the prompts i would input into python to demonstrate my working knowledge of the tool. 
