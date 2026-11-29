@@ -1,1 +1,118 @@
 # Final Analysis
+
+1. Executive Summary
+This project was developed to bridge my professional experience in consumer and mortgage lending with my academic background in finance and continued development in data science. Having gained exposure to auto lending, home equity lines of credit (HELOCs)m and mortgage lending, I wanted to explore how borrower financial characteristics could be examined through statistical analysis and predictive modeling
+The analysis incorporated exploratory data analysis, data quality assessments, correlation analysis, hypothesis testing, and 7 data visualizations. A logistic regression classification model was subsequently developed to evaluate the relationship between selected borrower characteristics and loan approval outcomes.
+The predictive model achieved 66% accuracy and an ROC-AUC of 0.697 on a held out test dataset of 100 applications. Model evaluation also identified differences in classification performance between approved and declined applications.
+This project represents an application of my finance education and lending experience through Python based statistical analysis and predictive modeling .It also establishes a technical foundation for my continued academic development through a planned Master of Science in Data Science program.
+
+2. Business Background and Analytical Objectives
+2.1 In my current role, I serve as a Business Analyst II. Prior to transition into this position, I spent approximately six years working in mortgage and home equity loss mitigation. Although my professional experience was primarily within the servicing state of the lending lifecycle rather than loan origination and underwriting, my responsibilities provided substantial exposure to borrower financial circumstances and repayment challenges.
+My work focused on assisting customers experiencing financial hardship and evaluating available home retention options designed to help borrowers maintain ownership of their properties. These responsibilities involved discussions surrounding repayment capacity, debt-to-income ratios, delinquency, and the potential credit implications associated with financial hardship.
+Combined with my formal education in finance and exposure to auto lending, mortgage lending, and home equity products, this experience has provided me with a broader understanding of the lending lifecycle. It has also strengthened my interest in examining the financial characteristics that influence lending outcomes and exploring how statistical analysis and predictive modeling can be applied to credit related business problems.
+
+2.2 Analytical Problem
+When evaluating a potential borrower’s creditworthiness, multiple financial characteristics must be considered to develop a comprehensive understanding of the applicants financial position and repayment capacity. Relying on a single metric may provide an incomplete assessment of an individuals ability to meet their financial obligations.
+For this project, eight borrower and loan characteristics were selected for examination; annual income, credit score, loan amount, debt to income ratio, employment length, loan to value ratio, savings balance, and prior delinquency history. Collectively these variables provide different perspectives on borrower financial capacity. Examining these characteristics together provides an opportunity to identify relationships and patterns associated with loan approval outcomes.
+The analytical problem is determining how these financial characteristics relate to approval decisions and whether statistical analysis and predictive modeling can identify meaningful patterns within the application dataset.
+
+2.3 Project Objectives
+The primary objective of this project was to examine the relationship between borrower financial characteristics and loan approval outcomes through exploratory data analysis, statistical testing, and predictive modeling with loan approval status being the dependent variable with 0 indication declined applications and 1 indicating approved applications. Using Python, the analysis aimed to identify patterns across financial variables, evaluate correlations, and determine whether meaningful statistical differences existed between approved and declined applications. An additional objective was to develop a logistic regression classification model to assess how effectively selected borrower characteristics could predict loan approval outcomes. Ultimately, the project sought to combine financial knowledge with practical data science techniques to demonstrate how analytical tools can be applied to lending related business problems.
+
+
+3. EXPLORATORY DATA ANALYSIS
+3.1 Data Set Overview
+Dataset size: 500 observations
+Number of variables: 13
+Application ID range: 1001 – 1500
+Dependent variable: loan_approved
+Outcome coding: 0 = Declined, 1 = Approved
+Initial inspection: First 5 rows, last 5 rows, and dataset dimensions:
+
+Initial Dataset Preview
+0              1001          94915  ...            12789              1
+1              1002          49776  ...             8189              1
+2              1003         117558  ...             7360              0
+3              1004         128791  ...             3780              0
+4              1005          32144  ...            71503              0
+..              ...            ...  ...              ...            ...
+495            1496         128481  ...            18562              1
+496            1497          34044  ...             1722              1
+497            1498          69800  ...             6780              1
+498            1499          31536  ...            18600              1
+499            1500          40008  ...            38532              0
+[500 rows x 13 columns]
+
+3.2 Data Quality Assessment
+The synthetic dataset was generated by Claude for analytical and educational purposes, therefore there are no missing, duplicate, or data quality issues.
+--- DATA QUALITY ASSESSMENT --
+Duplicate records: 0
+Missing values 0
+application_id              0
+annual_income               0
+credit_score                0
+loan_amount                 0
+debt_to_income_ratio_pct    0
+employment_length_years     0
+loan_to_value_ratio_pct     0
+loan_term_years             0
+loan_purpose                0
+property_type               0
+prior_delinquencies         0
+savings_balance             0
+loan_approved               0
+
+3.3 Summary Statistics
+Descriptive statistical analysis was conducted to examine the distribution and central tendencies of the financial and borrower related variables within the dataset. Using Python Pandas library, these statistics were generated to evaluate the distributions of the numerical variables.
+Write up: The descriptive statistics reveal considerable variation across the financial characteristics of the applicant population. Average annual income was approximately $90,357, compared with a median of $82,127. The average requested loan amount was approximately $252,154, while the median was $220,016. 
+The mean debt-to-income ratio was approximately 35.7%. In finance terms that means for every $100 of income, the borrower has $35.70 of debt obligation and in the lending world that is fair and favorable for most financial institutions. 
+The average loan-to-value ratio was 82.14%. To add context for non finance professionals, the lower the loan to value ratio, the less risk there  is to the lending financial institution in case of a loan default. Collectively, these findings establish a baseline for further examination of borrower characteristics across loan approval outcomes
+                                    mean            std      min       25%       50%        75%       max
+annual_income             500.0     90356.77    43357.53   23920.0  59536.75   82126.5   108708.25  260000.0
+credit_score              500.0     697.53      55.72       520.0    659.75     700.5      732.5     850.0
+loan_amount               500.0     252153.526  133629.72   47975.0  157487.0  220016.0  321879.75  650000.0
+debt_to_income_ratio_pct  500.0     35.7092      11.23       8.0    27.875     35.15     43.625      68.7
+employment_length_years   500.0     6.403       4.26         0.3       3.4       5.6        8.6      26.8
+loan_to_value_ratio_pct   500.0     82.14      11.29        49.0      74.2       82.5      90.3     110.0
+loan_term_years           500.0     26.06       5.86        15.0      20.0      30.0       30.0      30.0
+prior_delinquencies       500.0     0.452       0.648488     0.0       0.0       0.0        1.0       3.0
+savings_balance           500.0     29681.58   31475.42     837.0   10323.5   18862.5    36252.5  180000.0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
