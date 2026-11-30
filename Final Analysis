@@ -138,12 +138,36 @@ P-value: 6.188308158874454e-10
 Reject the null hypothesis.
 - Null hypothesis (Ho) = There is no statistically significant linear association between applicant credit scores and loan approval outcomes.
 - Alternative hypothesis (H1) = There is a statistically significant posoitve association between applicant credit scores nad loan approval outcomes.
+- P-value: The probability of obtaining test results at least as extreme as the observed data, assuming the null hypothesis is true
 
 Write up: Statistical Test and Results
 
+A point-biserial correlation test was conducted to evaluate the relationship between applicant credit scores and loan approval outcomes. This statistical method was selected because credit score is a continuous numerical variable, while loan approvail is a binary categorical variable with only 2 outcomes, 0 or 1.
+
+The analysis produced a correlation coefficient of 0.27 and a p-value of approximately 6.19 x 10^-10. Using a significance level of 0.05, the p value falls substantially below the established threshold. Therefore, we can reject the null hypothesis in favor of the alternative hypothesis.
+The results indicate a statistically significant positive association between credit scores and loan approval outcomes within the sythentic dataset. However, the correlation coefficient indicates a modest relationship rather than a strong one. Statistical significance does not establish causation or demonstrate that credit score solely determines an approval decision.
+
+4.3 Comparative Analysis of Approved vs. Declined  Applications
+-- APPROVED VS DECLINED LOAN COMPARISON --
+                       annual_income                        credit_score                          loan_amount                              debt_to_income_ratio_pct                     loan_to_value_ratio_pct                     employment_length_years                prior_delinquencies              savings_balance                       
+                       mean     median        std         mean   median       std           mean    median            std                     mean     median      std                    mean    median      std                    mean    median    std              mean  median       std            mean   median           std
+loan_approved                                                                                                                                                                                                                                                                                                                      
+0 - No            89529.766990  77830.5  44553.405140   679.436893  684.0  54.590747     254387.019417  208716.5  136153.258368                38.045146   37.3  10.480526               84.901456   85.0  10.830780                5.626699   4.85  3.831935        0.635922  0.0  0.751240       31537.417476  20306.5  32914.741502
+1 - Yes           90936.234694  84105.0  42566.644352   710.207483  713.0  53.022126     250588.561224  222629.5  132043.752991                34.072449   33.9  11.469212               80.219388   79.6  11.227225                6.946939   6.00  4.474132        0.323129  0.0  0.529997       28381.241497  18496.5  30415.836392
+
+Write up: 
+
+The comparative analysis identified several differences in the financial profiles of approved and declined applicants. Approved applicants demonstrated a higher average credit score of approximately 710, compared with 679 among declined applicants. They also exhibited lower average debt-to-income and loan-to-value ratios, suggesting comparatively stronger repayment capacity and lower collateral leverage within the dataset.
+Historical repayment behavior also differed between the groups. Declined applicants averaged approximately 0.64 prior delinquencies, compared with 0.32 among approved applicants. Employment length was also higher among approved applicants, averaging approximately 6.95 years versus 5.63 years for declined applicants.
+Interestingly, annual income and loan amount showed relatively small differences between the two groups. Declined applicants also demonstrated a higher average savings balance than approved applicants. These observations reinforce the importance of evaluating borrower characteristics collectively rather than relying on a single financial measure.
+From a lending-risk perspective, the differences in credit score, debt-to-income ratio, loan-to-value ratio, and prior delinquency history provide particularly relevant context for understanding the observed approval outcomes. However, these group comparisons are descriptive and do not independently establish that any individual characteristic caused an application to be approved or declined.
 
 
-
+4.4  DATA VISUALIZATION
+Variable: annual_income
+T-statistic: 0.3538
+P-value: 0.723627
+Result: No statistically significant difference
 
 
 
