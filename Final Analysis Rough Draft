@@ -30,6 +30,8 @@ Outcome coding: 0 = Declined, 1 = Approved
 Initial inspection: First 5 rows, last 5 rows, and dataset dimensions:
 
 Initial Dataset Preview
+               
+          application_id  annual_income       savings_balance    loan_approved
 0              1001          94915  ...            12789              1
 1              1002          49776  ...             8189              1
 2              1003         117558  ...             7360              0
