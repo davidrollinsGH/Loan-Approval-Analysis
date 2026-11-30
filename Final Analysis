@@ -168,9 +168,7 @@ Variable: annual_income
 T-statistic: 0.3538
 P-value: 0.723627
 Result: No statistically significant difference
-
-![Loan Approval Rate by Annual Income](Loan%20Approval%20Rate%20by%20Annual%20income%201.png)
-
+![Annual Income Approvatl Rate](./annual_income_approval.png)
 
 
 
