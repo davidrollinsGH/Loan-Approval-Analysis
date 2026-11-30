@@ -67,7 +67,7 @@ Descriptive statistical analysis was conducted to examine the distribution and c
 Write up: The descriptive statistics reveal considerable variation across the financial characteristics of the applicant population. Average annual income was approximately $90,357, compared with a median of $82,127. The average requested loan amount was approximately $252,154, while the median was $220,016. 
 The mean debt-to-income ratio was approximately 35.7%. In finance terms that means for every $100 of income, the borrower has $35.70 of debt obligation and in the lending world that is fair and favorable for most financial institutions. 
 The average loan-to-value ratio was 82.14%. To add context for non finance professionals, the lower the loan to value ratio, the less risk there  is to the lending financial institution in case of a loan default. Collectively, these findings establish a baseline for further examination of borrower characteristics across loan approval outcomes
-                                    mean            std      min       25%       50%        75%       max
+                                      mean         std      min       25%       50%        75%       max
 annual_income             500.0     90356.77    43357.53   23920.0  59536.75   82126.5   108708.25  260000.0
 credit_score              500.0     697.53      55.72       520.0    659.75     700.5      732.5     850.0
 loan_amount               500.0     252153.526  133629.72   47975.0  157487.0  220016.0  321879.75  650000.0
@@ -82,10 +82,6 @@ savings_balance           500.0     29681.58   31475.42     837.0   10323.5   18
 In addition to numerical financial characteristics, the dataset included categorical variables representing loan purpose and property type. 
 Frequency distibutions were used to evaluate the number of applications within each category and provide additional context for subsequet comparisons of loan approval outcomes.
 
-Write up:
-The categorical analysis revealed tha home purchases represented the largest loan-purpose category, accounting for 234 applications - 46.8% of the data set. Refinancing represented the second largest category at 26%, while debt consolidation and home improvement each accounted for 13.6%
-
-
 LOAN PURPOSE DISTRIBUTION
 loan_purpose
 Home Purchase         234 - 46.8%
@@ -99,10 +95,51 @@ Single Family    389 - 77.8%
 Condo             82 - 16.4%
 Multi-Family      29 - 5.8%
 
+Write up:
+The categorical analysis revealed tha home purchases represented the largest loan-purpose category, accounting for 234 applications - 46.8% of the data set. Refinancing represented the second largest category at 26%, while debt consolidation and home improvement each accounted for 13.6%
+The property-type distribution was heavily concentrated in single family residences, which represented 77.8% of all applications, condominiums accounted for 16.4%, while multi family units represented the remaining 5.8%
+These distributions provide additional context regarding the composition of the applicant population. The concentration of home purchase applications and single family properties also establishes an important consideration when interpreting the dataset: the results reflect a sample weighted toward these particular loan purposes and property types.
+
+4. Statistical Findings
+-- Pearson Correlation Matrix --
+                          annual_income    loan_approved
+annual_income                  1.000000        0.015982
+credit_score                  -0.012015        0.272072
+loan_amount                    0.844321       -0.014005
+debt_to_income_ratio_pct       0.042749       -0.174235
+loan_to_value_ratio_pct        0.000769       -0.204272
+employment_length_years       -0.002132        0.152432
+savings_balance                0.005517       -0.049404
+prior_delinquencies           -0.010218       -0.237644
+loan_approved                  0.015982        1.000000
 
 
 
+Write up: In finance there is a term called correlation coefficient (r), which is defined as a statistical number between -1, 0, and +1 that measures the strength and direction of a relationship between two variables.
+ 0 = no linerar relationship
+-1 = A perfect negative linear relationship. As one variable increases, the other decreases at a consistent rate.
++1 = Perfect positive linear relationship. Both variables increase/decrease in the same direction at a consistent rate
 
+The correlation matrix identified several relationships between borrower financial characteristics and loan approval outcomes. Credit score demonstrated the strongest positive association with approval(r=0.27), followed by employment length (r=0.15) indicating that as annual income rised so did the correlation with the chances of loan approval, per the data. 
+Conversely, prior delinquencies demonstrated the strongest negative association (r=-0.20) and debt-to-income ratio (r=-0.17)
+
+An additional relationship was identified between annual income and requested loan amount, which demonstrated a strong positive correlation (r=0.84). Which suggests that as applicants incrome increased, so did the amount of the loan they were requesting in their application, per this specific dataset.
+This suggests that higher income applicants in the dataset tended to request larger loan amounts. However,
+this relationship does not establish that income independently influences loan approval. 
+
+Overall, the findings suggest that credit history, employment history, employment characteristics, and borrower debt and collateral measures exhibit varying degrees of association with approval outcomes. These relationships provide a foundation for further statistical testing and predictive modeling.
+
+4.2 Hypothesis Testing
+
+-- Hypothesis Testing --
+Credit Score vs Loan Approval
+Correlation: 0.27207232613218674
+P-value: 6.188308158874454e-10
+Reject the null hypothesis.
+- Null hypothesis (Ho) = There is no statistically significant linear association between applicant credit scores and loan approval outcomes.
+- Alternative hypothesis (H1) = There is a statistically significant posoitve association between applicant credit scores nad loan approval outcomes.
+
+Write up: Statistical Test and Results
 
 
 
