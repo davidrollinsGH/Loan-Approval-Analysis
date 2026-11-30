@@ -13,6 +13,7 @@ Technical Stack
 - Seaborn
 - Scipy
 - Scikit-learn
+- Github
 
 Research Objectives
 - Evaluate relationships between borrower characteristics and loan approval status
