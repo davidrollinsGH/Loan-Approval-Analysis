@@ -166,17 +166,34 @@ From a lending-risk perspective, the differences in credit score, debt-to-income
 
 
 4.4  DATA VISUALIZATION
-Variable: annual_income
-T-statistic: 0.3538
-P-value: 0.723627
-Result: No statistically significant difference
-![Annual Income Approvatl Rate](./annual_income_approval.png)
+1. Annual Income Approval Rate
+2. Credit Score Distribution by Loan Approval Status
+3. Loan Approval by Debt-to-Income Ratio
+4. Loan Approval Rate by Savings Balance
+5. Loan Approval Rate by Loan-to-Value Ratio
+6. Loan Approval Rate by Prior Delinquencies
 
 
 
+5. Predict Modeling and Model Evaluation
 
+TRAINING DATA SHAPE: (400, 7)
+TESTING DATA SHAPE: (100, 7)
 
+LOGISTIC REGRESSION MODEL
+Model training completed.
+Number of training records: 400
+Number of testing records: 100
 
+MODEL PERFORMANCE RESULTS
+-------------------------
+Accuracy: 0.6600
+Precision: 0.6761
+Recall: 0.8136
+F1-Score: 0.7385
+ROC-AUC: 0.6970
+
+Write up: 
 
 
 
