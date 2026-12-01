@@ -1,0 +1,56 @@
+-- LOAN APPROVAL ANALYSIS: SQL --
+
+This section demonstrates the application of SQL
+to a synthetic dataset containing 500 loan application.
+
+The Objective is to demonstrate SQL querying,
+data manipulation, filtering, and analytical
+techniquees using borrower nad loan characteristics
+from the original Python Analysis,
+
+The SQL component complements the Python analysis by demonstrating
+ the use of multiple analytical tools to investigate
+a lending related business problem.
+
+--- SELECT *
+FROM laa ;
+--- Queries the whole data set
+
+SELECT application_id, 
+debt_to_income_ratio_pct,
+loan_approved, RANK() OVER(ORDER BY debt_to_income_ratio_pct DESC) as dti_rank
+FROM laa ;
+--- This query ranks DTI from highest to lowest, and also showers whether the loan was approved or not
+
+--- SELECT
+application_id,
+loan_amount,
+loan_purpose
+from laa
+WHERE loan_amount BETWEEN 100000 AND 300000 ;
+--- Querying applicants with loan request amounts between $100,000 and $300,000
+
+--- SELECT 
+    loan_approved,
+    COUNT(*) AS Applications,
+    ROUND(AVG(credit_score), 2) AS avg_credit_score,
+    ROUND(AVG(debt_to_income_ratio_pct), 2) AS avg_dti,
+    ROUND(AVG(loan_to_value_ratio_pct), 2) AS avg_ltv,
+    ROUND(AVG(prior_delinquencies), 2) AS avg_delinquencies,
+    ROUND(AVG(employment_length_years), 2) AS avg_employment
+FROM laa
+GROUP BY loan_approved;
+--- This allows you to compare the financial characterisitcs of approved and declined applicants for the selected criteria
+
+--- SELECT application_id,
+savings_balance,
+annual_income,
+credit_score
+from laa
+WHERE savings_balance > (
+     SELECT avg(savings_balance)
+     FROM laa)
+     ORDER BY savings_balance ;
+--- Using a subquuery to find the applicaitons with savings above the dataset avereage 
+
+
