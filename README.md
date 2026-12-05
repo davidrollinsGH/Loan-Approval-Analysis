@@ -23,7 +23,8 @@ Step 1: Exploratory Data Analysis
 Step 2: Data Cleaning & Preparation
 Step 3: Descriptive and inferential Statistics
 Step 4: Data Visualization
-Step 5: Executive Summary
+Step 5: Statistical Findings
+Step 6:Executive Summary
 
 
 Project Status: 12/29
