@@ -23,9 +23,8 @@ Step 1: Exploratory Data Analysis
 Step 2: Data Cleaning & Preparation
 Step 3: Descriptive and inferential Statistics
 Step 4: Data Visualization
-Step 5: Statistical & predictive modeling of choice
-Step 6: Project Analysis Deep Dive
+Step 5: Project Analysis Deep Dive
 
 
 Project Status: 12/29
-In Development - Step 6: Project Analysis Deep Dive
+In Development - Step 5: Project Analysis Deep Dive
