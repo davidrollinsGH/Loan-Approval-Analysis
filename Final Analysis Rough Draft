@@ -195,8 +195,22 @@ ROC-AUC: 0.6970
 
 Write up: 
 
+I was able to use the Python library SciKit-Learn to run a logistic regression model to evaluate our dataset. Logistic regressionwas selected as the predictive modeling technique because the target variable, 'loan_approved', represents a binary classification outcome (0 = declined, 1 = approved). 
+The model estimates the probability ofan application being classifiedas approved ordeclined based on multipleborrower and loan characteristics
+
+Asa reminder, the model incorporated borrower and loancharacteristics, including annual income,credit score,loan amount, debt-to-income ratio, employment length, loan-to-value, prior delinquencies, andsavings balances.
+Before model development, the dataset was divided into training and testing subsets using an 80/20 split. Stratifiedsampling was applied to maintain the distribution ofapproval outcomesacross both subsets. A random state of 42was specified to support reprodicibility,resulting in 400 training records and 100 testing records.
+Model performancewas evaluated using accuracy, precision, recall,F1-score,and the areaunder the receiver operating characteristic curve (ROC-AUC). The model achieved accuracy of 66%, PRECISION OF 67.61%, RECALL OF 81.36%, and an f1-score OF 73.85%. The ROC-AUC score of 69.70% indicates modest discriminatory ability between approved anddeclined applications.
+
+Overall, the results demonstrate the application ofsupervised machine learning to alending related classification problem. While the model identified patternsassociated with loan approval outcomes, its performance indicates opportunities for further refinement and comparisonn
+against alternative classification techniques. I would also like to remind the reader that the dataset is synthetic, and does not represent real underwriting outcomes, or performances.
 
 
+5.1 Confusion Matrix
+- Confusion Matrix Graphic
+- A confusion matrixis a graphic with 4 subsets, False/True positive, and false/true negative.
+
+Write up: 
 
 
 
