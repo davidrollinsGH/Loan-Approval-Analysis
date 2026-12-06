@@ -1,0 +1,374 @@
+1. Executive Summary
+
+This project examines borrower and loan characteristics associated with loan approval outcomes using a synthetic dataset containing 500 loan applications and 13 variables. The analysis applies financial knowledge, exploratory data analysis, statistical testing, and data visualization to investigate relationships between borrower financial profiles and lending outcomes.
+
+The project was developed to demonstrate the application of analytical tools to a lending-related business problem while incorporating practical knowledge of consumer lending, mortgage servicing, and financial risk assessment.
+
+Python was used to perform data exploration, descriptive statistical analysis, hypothesis testing, and visualization. SQL was incorporated to demonstrate data retrieval, filtering, aggregation, and analytical querying using the same loan application dataset.
+
+The analysis examines several borrower and loan characteristics, including annual income, credit score, debt-to-income ratio (DTI), loan-to-value ratio (LTV), employment history, savings balance, loan amount, and prior delinquencies.
+
+The findings demonstrate differences in borrower characteristics across approved and declined applications, with credit score, DTI, LTV, employment length, and prior delinquency history showing statistically significant group differences in the analysis.
+
+Because the dataset is synthetic, the findings are intended to demonstrate analytical techniques and financial interpretation rather than represent actual lending portfolio performance.
+
+2. Business Background and Analytical Objectives
+
+2.1 Business Background
+
+The project draws upon professional experience in banking and lending, including exposure to consumer lending, mortgages, home equity products, and mortgage loss mitigation.
+
+Working within mortgage loss mitigation provided exposure to borrower repayment capacity, financial hardship, delinquency behavior, debt obligations, and home retention options. These experiences provided practical context for examining the financial characteristics commonly considered when evaluating borrower risk.
+
+The objective was to apply this business knowledge within a structured analytical environment using Python and SQL.
+
+2.2 Analytical Problem
+
+Loan approval decisions involve evaluating multiple financial and borrower-related characteristics rather than relying on a single measure of creditworthiness.
+
+This project examines how selected borrower and loan characteristics differ between approved and declined applications. Particular attention is given to repayment capacity, credit history, collateral exposure, employment stability, and available savings.
+
+The analysis focuses on the following eight financial and borrower-related variables:
+
+Annual income
+Credit score
+Loan amount
+Debt-to-income ratio
+Employment length
+Loan-to-value ratio
+Prior delinquencies
+Savings balance
+2.3 Project Objectives
+
+The primary objectives were to:
+
+Examine the structure and characteristics of a loan application dataset.
+Evaluate the distribution of borrower financial characteristics.
+Identify relationships between financial variables and loan approval outcomes.
+Compare borrower characteristics across approved and declined applications.
+Conduct statistical testing to evaluate selected relationships.
+Develop visualizations to communicate analytical findings.
+Apply SQL to retrieve, filter, aggregate, and analyze loan application records.
+2.4 Dataset Overview
+
+The project utilized a synthetic dataset containing 500 loan applications and 13 columns.
+
+The dataset included application identifiers, borrower financial information, loan characteristics, categorical application attributes, and a binary loan approval outcome.
+
+The target variable was loan_approved, where:
+
+1 represents an approved application.
+0 represents a declined application.
+The dataset contained 294 approved applications and 206 declined applications, representing an overall approval rate of 58.8%.
+
+The remaining variables provided information about borrower income, credit history, debt obligations, employment, savings, loan purpose, property type, and collateral characteristics.
+
+3. Exploratory Data Analysis
+
+3.1 Dataset Exploration
+
+Exploratory data analysis was performed to examine the structure, dimensions, and characteristics of the dataset before conducting statistical analysis.
+
+Initial exploration included reviewing sample records, identifying column names and data types, examining descriptive statistics, and evaluating the distribution of numerical and categorical variables.
+
+The analysis used Python’s Pandas and NumPy libraries to inspect and manipulate the dataset.
+
+3.2 Data Quality Assessment
+
+Data quality assessment was included as part of the exploratory process to examine missing values, duplicate records, and variable data types.
+
+These checks are important for identifying potential inconsistencies that could affect subsequent calculations and statistical analysis.
+
+The results of the missing-value and duplicate checks should be documented alongside the corresponding Python outputs.
+
+3.3 Descriptive Statistical Analysis
+
+Descriptive statistics were calculated to evaluate the distribution of borrower and loan characteristics.
+
+Several observations emerged from the numerical summaries:
+
+Annual income: Average annual income was approximately $90,357, with a median of $82,126.50.
+Credit score: The average credit score was approximately 697.53, with a median of 700.50.
+Loan amount: The average requested loan amount was approximately $252,154.
+Debt-to-income ratio: Average DTI was approximately 35.79%.
+Employment length: Average employment length was approximately 6.40 years.
+Loan-to-value ratio: Average LTV was approximately 82.15%.
+Prior delinquencies: The average number of prior delinquencies was approximately 0.45.
+Savings balance: Average savings balance was approximately $29,682.
+These measures provided an initial understanding of the borrower population and established a foundation for comparing financial characteristics across approval outcomes.
+
+3.4 Categorical Variable Analysis
+
+Categorical variables were examined to understand the composition of the application population.
+
+Loan purpose was distributed as follows:
+
+Home Purchase: 46.8%
+Refinance: 26.0%
+Debt Consolidation: 13.6%
+Home Improvement: 13.6%
+Property type was distributed as follows:
+
+Single Family: 77.8%
+Condo: 16.4%
+Multi-Family: 5.8%
+The distributions demonstrate that home purchase applications represented the largest portion of the dataset and single-family properties accounted for the majority of applications.
+
+4. Statistical Analysis and Findings
+
+4.1 Correlation Analysis
+
+Correlation analysis was conducted to examine the direction and strength of linear relationships between selected financial variables and loan approval outcomes.
+
+The analysis identified the following correlations with loan approval:
+
+Variable
+
+Correlation
+
+Credit score
+
++0.2721
+
+Employment length
+
++0.1524
+
+Annual income
+
++0.0160
+
+Loan amount
+
+-0.0140
+
+Savings balance
+
+-0.0494
+
+Debt-to-income ratio
+
+-0.1742
+
+Loan-to-value ratio
+
+-0.2043
+
+Prior delinquencies
+
+-0.2376
+
+Credit score demonstrated the strongest positive correlation with loan approval among the examined variables. Prior delinquencies, LTV, and DTI demonstrated negative correlations.
+
+Annual income and loan amount showed relatively weak correlations with approval outcomes in this dataset.
+
+An additional finding was the strong positive correlation between annual income and loan amount, with a correlation coefficient of approximately 0.8443.
+
+Correlation measures indicate the direction and strength of association but do not establish causation.
+
+4.2 Hypothesis Testing
+
+A point-biserial correlation test was conducted to evaluate the relationship between credit score and loan approval status.
+
+The hypotheses were established as follows:
+
+Null Hypothesis (H0): There is no statistically significant linear association between credit score and loan approval status.
+
+Alternative Hypothesis (H1): There is a positive statistically significant linear association between credit score and loan approval status.
+
+The analysis produced the following results:
+
+Correlation coefficient: 0.2721
+P-value: Approximately 6.19 × 10⁻¹⁰
+Sample size: 500
+Significance level: 0.05
+Because the p-value was below the selected significance level of 0.05, the null hypothesis was rejected.
+
+The results indicate a statistically significant positive association between credit score and loan approval status. However, the magnitude of the correlation was modest, suggesting that credit score alone does not explain approval outcomes.
+
+4.3 Comparative Analysis of Approved and Declined Applications
+
+The borrower characteristics of approved and declined applications were compared using group-level descriptive statistics.
+
+Variable
+
+Declined
+
+Approved
+
+Annual income
+
+$89,529.77
+
+$90,936.23
+
+Credit score
+
+679.44
+
+710.21
+
+Loan amount
+
+$254,387.02
+
+$250,586.56
+
+DTI
+
+38.05%
+
+34.07%
+
+LTV
+
+84.90%
+
+80.22%
+
+Employment length
+
+5.63 years
+
+6.95 years
+
+Prior delinquencies
+
+0.64
+
+0.32
+
+Savings balance
+
+$31,537.42
+
+$28,381.24
+
+The comparison revealed differences across several borrower financial characteristics.
+
+Approved applications demonstrated higher average credit scores, longer employment histories, lower average DTI, lower average LTV, and fewer prior delinquencies than declined applications.
+
+Annual income and requested loan amounts showed relatively small differences between the two groups. The declined group also demonstrated a higher average savings balance, illustrating that individual financial characteristics do not necessarily move in the same direction across approval outcomes.
+
+The comparison provides additional context for understanding how multiple borrower characteristics relate to observed lending outcomes.
+
+5. SQL Data Analysis
+
+5.1 SQL Implementation
+
+SQL was incorporated into the project to demonstrate the ability to retrieve, filter, organize, and analyze structured loan application data.
+
+The same dataset used for the Python analysis was utilized for SQL querying, allowing the project to examine the same borrower characteristics through a different analytical tool.
+
+5.2 Data Retrieval and Filtering
+
+SQL queries were developed to retrieve application records and examine specific borrower populations based on financial characteristics.
+
+Filtering criteria included credit score, annual income, loan amount, debt-to-income ratio, loan-to-value ratio, and prior delinquency history.
+
+These queries demonstrate the use of SELECT statements, WHERE conditions, comparison operators, and sorting techniques to retrieve relevant records.
+
+5.3 Aggregation and Grouping
+
+Aggregate functions were used to summarize application characteristics and compare borrower groups.
+
+The SQL analysis incorporated functions such as COUNT, AVG, SUM, MIN, MAX, and ROUND, alongside GROUP BY and HAVING clauses.
+
+These techniques support the calculation of average borrower characteristics, application counts, and approval percentages across selected categories.
+
+5.4 Conditional Analysis
+
+Conditional logic using CASE statements was incorporated to classify borrower characteristics into analytical categories.
+
+Examples included credit score classifications, employment length categories, and DTI segments.
+
+Conditional aggregation was also used to compare approved and declined applications within selected groups.
+
+5.5 Subqueries and Analytical Queries
+
+Subqueries were incorporated to retrieve records based on calculated benchmarks, including identifying applications with savings balances above the overall dataset average.
+
+Additional queries examined relationships between loan purpose, property type, and approval outcomes.
+
+Together, these exercises demonstrate the application of SQL to practical lending-related analytical questions.
+
+6. Tools and Technologies
+
+The project utilized the following tools and libraries:
+
+Technology
+
+Application
+
+Python
+
+Primary programming language
+
+PyCharm
+
+Development environment
+
+Pandas
+
+Data manipulation and exploration
+
+NumPy
+
+Numerical operations
+
+Matplotlib
+
+Data visualization
+
+Seaborn
+
+Statistical visualization
+
+SciPy
+
+Statistical analysis and hypothesis testing
+
+Scikit-learn
+
+Supplementary predictive modeling work
+
+SQL
+
+Data retrieval, filtering, and aggregation
+
+GitHub
+
+Project documentation and version control
+
+PowerPoint
+
+Final analytical presentation
+
+PDF
+
+Final presentation distribution format
+
+7. Project Limitations
+
+Several limitations should be considered when interpreting the findings.
+
+First, the dataset is synthetic and does not represent actual loan applications or a real lending institution’s underwriting policies.
+
+Second, the analysis is limited to the borrower and loan characteristics included in the dataset. Additional variables could influence actual lending decisions but were not incorporated into this project.
+
+Third, correlation and statistical significance do not establish causation. Observed differences between approved and declined applications should be interpreted as associations within the dataset rather than definitive explanations of underwriting decisions.
+
+Finally, the sample contains 500 applications, which provides a foundation for demonstrating analytical techniques but does not represent the scale or complexity of an actual lending portfolio.
+
+8. Conclusion
+
+This project demonstrates the application of financial knowledge and analytical tools to a lending-related business problem.
+
+Through exploratory data analysis, descriptive statistics, correlation analysis, hypothesis testing, and comparative analysis, the project examined differences in borrower characteristics across approved and declined loan applications.
+
+The findings identified relationships between loan approval outcomes and several financial characteristics, particularly credit score, debt-to-income ratio, loan-to-value ratio, employment history, and prior delinquency behavior.
+
+The integration of Python and SQL demonstrates the ability to work with structured financial data using multiple analytical tools. Python supported statistical analysis and visualization, while SQL provided a framework for data retrieval, filtering, and aggregation.
+
+The project represents an application of finance and data analytics to a practical business problem and establishes a foundation for continued development in financial analytics, credit risk analysis, and data science.
+
