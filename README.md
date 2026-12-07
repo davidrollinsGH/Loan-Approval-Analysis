@@ -1,31 +1,61 @@
-Loan Approval Analysis
-Project Overview:
-Exploratory data analysis of 500 synthetic loan applications using Python. This project examines borrower financial characteristics and their relationships with loan approval outcomes
+# Loan Approval Analysis Project
 
-Background & Motivation:
-Combining a pending start to a masters of science in data science program, a bachelors in finance, and 7+ years of banking experience. This loan analysis projects connects to and builds on my extensive experience dealing with mortgage and auto loans.
+## Project Overview
 
-Technical Stack
-- Python
-- Pandas
-- Numpy
-- Matplotlib
-- Seaborn
-- Scipy
-- Scikit-learn
-- Github
+Conducting an exploratory and statistical analysis of 500 synthetic loan applications using Python to evaluate borrower financial characteristics and identify factors associated with loan approval outcomes. The project applies data analysis, statistical inference, visualization, and predictive modeling techniques to examine relationships between borrower creditworthiness, financial capacity, and lending decisions.
 
-Research Objectives
-- Evaluate relationships between borrower characteristics and loan approval status
+### Background & Motivation
 
-Development Roadmap
-Step 1: Exploratory Data Analysis
-Step 2: Data Cleaning & Preparation
-Step 3: Descriptive and inferential Statistics
-Step 4: Data Visualization
-Step 5: Statistical Findings
-Step 6:Executive Summary
+This project bridges my academic background in finance, 7+ years of banking and consumer lending experience, and continued technical development through an upcoming Master of Science in Data Science program.
 
+Drawing on professional experience in mortgage servicing, borrower financial assessments, and loan loss mitigation, this analysis applies financial industry knowledge to a data-driven lending scenario. The objective is to strengthen my analytical capabilities while demonstrating how statistical methods and Python-based tools can support lending decisions, credit risk assessment, and financial analysis.
 
-Project Status: 12/5
-In Development 
+### Technical Stack
+
+Python
+
+Pandas
+
+NumPy
+
+Matplotlib
+
+Seaborn
+
+SciPy
+
+SQL
+
+GitHub
+
+### Research Objectives
+
+Evaluate relationships between borrower financial characteristics and loan approval outcomes.
+
+Examine the influence of credit scores, debt-to-income ratios, loan-to-value ratios, and other lending variables.
+
+Apply descriptive and inferential statistics to identify meaningful patterns and statistical relationships.
+
+Develop visualizations to communicate borrower characteristics and lending trends.
+
+Explore logistic regression as a classification technique for evaluating loan approval outcomes.
+
+Translate statistical findings into practical insights relevant to consumer lending and credit risk analysis.
+
+### Development Roadmap
+
+Exploratory Data Analysis (EDA)
+
+Data Cleaning & Preparation
+
+Descriptive and Inferential Statistics
+
+Data Visualization
+
+Statistical Analysis & Findings
+
+Executive Summary & Financial Interpretation
+
+## Project Status
+
+### In Development | Last Updated: December 6, 2026
